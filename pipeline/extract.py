@@ -14,7 +14,8 @@ def file_hash(path: Path) -> str:
 
 
 def list_incoming(folder: Path) -> list[Path]:
-    files = sorted(p for p in folder.glob("*.csv") if p.is_file())
+    # case-insensitive sort so the processing order is identical on Windows and Linux
+    files = sorted((p for p in folder.glob("*.csv") if p.is_file()), key=lambda p: p.name.lower())
     log.info("found %d file(s) in %s", len(files), folder)
     return files
 
