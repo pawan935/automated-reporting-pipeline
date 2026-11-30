@@ -1,5 +1,7 @@
 # ⚙️ Automated Weekly Reporting Pipeline
 
+[![CI](https://github.com/pawan935/automated-reporting-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/pawan935/automated-reporting-pipeline/actions/workflows/ci.yml)
+
 **The problem:** every Monday someone downloads the sales exports, fixes errors by hand, copies the data into Excel, rebuilds the pivot tables and emails a summary. That's 2–4 hours a week, and mistakes slip through.
 
 **The solution:** a Python pipeline that does it all in seconds and is safe to run on a schedule:
