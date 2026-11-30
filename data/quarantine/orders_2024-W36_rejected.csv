@@ -1,0 +1,16 @@
+order_id,order_date,region,product,category,quantity,unit_price,discount,reason
+ORD700067,2024-09-05,North,Cotton T-Shirt,Clothing,2,22,0.0,duplicate order_id in file
+ORD700067,2024-09-03,South,Dumbbell Set,Sports,1,110,0.0,duplicate order_id in file
+ORD700091,not a date,West,Dumbbell Set,Sports,2,110,0.0,invalid date
+ORD700110,2024-09-08,,Water Bottle,Sports,3,18,0.1,missing value
+ORD700114,2024-09-05,East,Water Bottle,Sports,2,18,1.5,discount out of range
+ORD700126,2024-09-08,South,Water Bottle,Sports,-1,18,0.1,quantity not a positive whole number
+ORD700145,not a date,North,Hair Dryer,Beauty,1,75,0.0,invalid date
+ORD700237,2024-09-06,East,Denim Jeans,Clothing,1,65,1.5,discount out of range
+ORD700282,2024-09-04,North,Power Bank,Electronics,4,35,0.2,duplicate order_id in file
+ORD700282,2024-09-04,East,Cotton T-Shirt,Clothing,4,22,0.0,duplicate order_id in file
+ORD700311,2024-09-08,West,Cotton T-Shirt,Misc,3,22,0.05,unknown category
+ORD700365,2024-09-06,,Dumbbell Set,Sports,2,110,0.1,missing value
+ORD700407,2024-09-05,North,Smart Watch,Electronics,-4,149,0.0,quantity not a positive whole number
+ORD700464,2024-09-06,North,Coffee Maker,Home,-2,89,0.1,quantity not a positive whole number
+ORD700470,2024-09-08,North,Face Serum,Misc,1,32,0.2,unknown category

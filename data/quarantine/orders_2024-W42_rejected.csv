@@ -1,0 +1,16 @@
+order_id,order_date,region,product,category,quantity,unit_price,discount,reason
+ORD703343,2024-10-17,,Running Jacket,Clothing,4,95,0.2,missing value
+ORD703345,2024-10-16,,Yoga Mat,Sports,1,28,0.1,missing value
+ORD703387,not a date,North,Cotton T-Shirt,Clothing,4,22,0.0,invalid date
+ORD703451,2024-10-17,South,Running Jacket,Clothing,4,95,1.5,discount out of range
+ORD703510,2024-10-20,South,Bluetooth Speaker,Electronics,1,79,0.0,duplicate order_id in file
+ORD703510,2024-10-16,East,Running Jacket,Clothing,1,95,0.05,duplicate order_id in file
+ORD703583,not a date,North,Throw Blanket,Home,3,45,0.2,invalid date
+ORD703631,2024-10-17,South,Wireless Earbuds,Electronics,-2,59,0.0,quantity not a positive whole number
+ORD703670,2024-10-14,East,Cotton T-Shirt,Clothing,2,22,0.0,duplicate order_id in file
+ORD703670,2024-10-15,South,Denim Jeans,Clothing,1,65,1.5,discount out of range
+ORD703718,2024-10-14,West,Wireless Earbuds,Misc,1,59,0.0,unknown category
+ORD703735,2024-10-15,North,Dumbbell Set,Sports,-4,110,0.0,quantity not a positive whole number
+ORD703769,2024-10-17,North,Power Bank,Misc,1,35,0.0,unknown category
+ORD703779,2024-10-14,West,Cotton T-Shirt,Misc,2,22,0.0,unknown category
+ORD703859,2024-10-18,North,Desk Lamp,Home,-1,39,0.1,quantity not a positive whole number

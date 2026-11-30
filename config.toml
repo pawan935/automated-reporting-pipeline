@@ -1,0 +1,18 @@
+# Pipeline configuration - change paths or rules here, not in the code.
+
+[paths]
+incoming   = "data/incoming"      # new weekly export files land here
+quarantine = "data/quarantine"    # rejected rows are written here with a reason
+warehouse  = "data/warehouse.db"  # SQLite database (swap for Postgres in production)
+reports    = "reports"
+logs       = "logs"
+
+[validation]
+required_columns   = ["order_id", "order_date", "region", "product", "category", "quantity", "unit_price", "discount"]
+allowed_categories = ["Electronics", "Home", "Clothing", "Beauty", "Sports"]
+allowed_regions    = ["North", "South", "East", "West"]
+max_discount       = 0.9
+
+[report]
+company_name = "Demo Retail Co."
+top_n_products = 10

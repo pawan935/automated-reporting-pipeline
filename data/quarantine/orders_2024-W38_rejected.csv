@@ -1,0 +1,15 @@
+order_id,order_date,region,product,category,quantity,unit_price,discount,reason
+ORD701117,2024-09-20,East,Throw Blanket,Misc,2,45,0.2,unknown category
+ORD701170,2024-09-19,East,Hair Dryer,Beauty,4,75,0.15,duplicate order_id in file
+ORD701170,2024-09-20,North,Dumbbell Set,Sports,1,110,0.1,duplicate order_id in file
+ORD701173,2024-09-22,,Running Jacket,Clothing,2,95,0.0,missing value
+ORD701195,not a date,West,Face Serum,Beauty,1,32,0.0,invalid date
+ORD701202,2024-09-21,North,Coffee Maker,Misc,1,89,0.1,unknown category
+ORD701312,2024-09-17,East,Smart Watch,Electronics,1,149,1.5,discount out of range
+ORD701370,2024-09-22,North,Desk Lamp,Home,-1,39,0.15,quantity not a positive whole number
+ORD701449,2024-09-21,North,Running Jacket,Clothing,1,95,0.2,duplicate order_id in file
+ORD701449,2024-09-21,East,Power Bank,Electronics,1,35,0.15,duplicate order_id in file
+ORD701509,2024-09-19,,Face Serum,Beauty,1,32,0.0,missing value
+ORD701512,not a date,South,Dumbbell Set,Sports,1,110,0.1,invalid date
+ORD701513,2024-09-22,East,Hair Dryer,Beauty,4,75,1.5,discount out of range
+ORD701533,2024-09-18,East,Yoga Mat,Sports,-1,28,0.0,quantity not a positive whole number

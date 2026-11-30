@@ -1,0 +1,18 @@
+order_id,order_date,region,product,category,quantity,unit_price,discount,reason
+ORD702196,2024-09-30,South,Denim Jeans,Clothing,1,65,1.5,discount out of range
+ORD702245,not a date,South,Running Jacket,Clothing,1,95,0.0,invalid date
+ORD702275,2024-09-30,,Face Serum,Beauty,2,32,0.0,missing value
+ORD702282,2024-10-02,East,Desk Lamp,Home,-1,39,0.2,quantity not a positive whole number
+ORD702287,2024-10-05,East,Face Serum,Beauty,3,32,0.0,duplicate order_id in file
+ORD702287,2024-10-01,East,Yoga Mat,Sports,1,28,0.1,duplicate order_id in file
+ORD702346,not a date,South,Denim Jeans,Clothing,1,65,0.0,invalid date
+ORD702471,2024-10-04,West,Hair Dryer,Beauty,1,75,0.2,duplicate order_id in file
+ORD702471,2024-10-01,West,Coffee Maker,Home,1,89,0.0,duplicate order_id in file
+ORD702488,2024-10-03,East,Throw Blanket,Misc,3,45,0.0,unknown category
+ORD702505,2024-10-06,South,Water Bottle,Sports,-2,18,0.0,quantity not a positive whole number
+ORD702535,2024-10-03,North,Dumbbell Set,Sports,2,110,1.5,discount out of range
+ORD702550,2024-10-06,North,Denim Jeans,Misc,4,65,0.0,unknown category
+ORD702555,not a date,West,Coffee Maker,Home,1,89,0.05,invalid date
+ORD702575,2024-10-06,North,Bluetooth Speaker,Electronics,-4,79,0.0,quantity not a positive whole number
+ORD702590,2024-10-04,,Running Jacket,Clothing,1,95,0.0,missing value
+ORD702720,2024-10-04,South,Wireless Earbuds,Misc,3,59,0.15,unknown category

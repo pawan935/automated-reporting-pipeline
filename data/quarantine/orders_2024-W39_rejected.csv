@@ -1,0 +1,17 @@
+order_id,order_date,region,product,category,quantity,unit_price,discount,reason
+ORD701648,2024-09-24,West,Yoga Mat,Sports,1,28,1.5,discount out of range
+ORD701669,2024-09-27,East,Face Serum,Misc,1,32,0.15,unknown category
+ORD701752,2024-09-29,South,Running Jacket,Clothing,-1,95,0.15,quantity not a positive whole number
+ORD701799,2024-09-24,,Desk Lamp,Home,2,39,0.2,missing value
+ORD701835,2024-09-28,North,Coffee Maker,Misc,1,89,0.15,unknown category
+ORD701917,2024-09-27,South,Running Jacket,Clothing,-1,95,0.15,quantity not a positive whole number
+ORD701936,2024-09-26,North,Face Serum,Misc,2,32,0.0,unknown category
+ORD701947,2024-09-26,North,Smart Watch,Electronics,-1,149,0.0,quantity not a positive whole number
+ORD701991,2024-09-28,East,Hair Dryer,Beauty,2,75,0.2,duplicate order_id in file
+ORD701991,2024-09-24,North,Throw Blanket,Home,3,45,0.0,duplicate order_id in file
+ORD702050,2024-09-25,North,Face Serum,Beauty,1,32,1.5,discount out of range
+ORD702073,not a date,East,Bluetooth Speaker,Electronics,2,79,0.05,invalid date
+ORD702083,not a date,North,Yoga Mat,Sports,1,28,0.1,invalid date
+ORD702110,2024-09-28,,Smart Watch,Electronics,1,149,0.2,missing value
+ORD702120,2024-09-23,South,Yoga Mat,Sports,1,28,0.1,duplicate order_id in file
+ORD702120,2024-09-27,South,Yoga Mat,Sports,1,28,0.1,duplicate order_id in file

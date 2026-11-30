@@ -1,0 +1,17 @@
+order_id,order_date,region,product,category,quantity,unit_price,discount,reason
+ORD703954,2024-10-22,,Hair Dryer,Beauty,2,75,0.2,missing value
+ORD703998,2024-10-24,East,Face Serum,Beauty,-1,32,0.1,quantity not a positive whole number
+ORD704070,2024-10-23,South,Smart Watch,Misc,1,149,0.0,unknown category
+ORD704102,2024-10-22,East,Denim Jeans,Clothing,1,65,1.5,discount out of range
+ORD704238,2024-10-22,North,Denim Jeans,Clothing,-2,65,0.2,quantity not a positive whole number
+ORD704241,2024-10-21,North,Desk Lamp,Home,2,39,0.0,duplicate order_id in file
+ORD704241,2024-10-24,South,Running Jacket,Clothing,3,95,0.0,duplicate order_id in file
+ORD704252,2024-10-22,,Denim Jeans,Clothing,3,65,0.0,missing value
+ORD704279,not a date,North,Water Bottle,Sports,1,18,0.1,invalid date
+ORD704289,2024-10-26,South,Hair Dryer,Beauty,-2,75,0.15,quantity not a positive whole number
+ORD704344,2024-10-22,North,Cotton T-Shirt,Clothing,1,22,0.15,duplicate order_id in file
+ORD704344,2024-10-25,West,Power Bank,Electronics,2,35,0.0,duplicate order_id in file
+ORD704350,2024-10-24,North,Cotton T-Shirt,Misc,4,22,0.05,unknown category
+ORD704365,2024-10-26,South,Face Serum,Beauty,1,32,1.5,discount out of range
+ORD704379,2024-10-26,West,Running Jacket,Misc,2,95,0.0,unknown category
+ORD704393,not a date,West,Denim Jeans,Clothing,4,65,0.05,invalid date

@@ -1,0 +1,17 @@
+order_id,order_date,region,product,category,quantity,unit_price,discount,reason
+ORD702777,2024-10-13,North,Yoga Mat,Sports,2,28,1.5,discount out of range
+ORD702795,2024-10-11,South,Hair Dryer,Beauty,-1,75,0.15,quantity not a positive whole number
+ORD702925,2024-10-13,North,Desk Lamp,Misc,4,39,0.0,unknown category
+ORD702940,2024-10-07,South,Cotton T-Shirt,Clothing,-1,22,0.1,quantity not a positive whole number
+ORD702993,2024-10-09,South,Coffee Maker,Home,3,89,0.05,duplicate order_id in file
+ORD702993,2024-10-12,South,Bluetooth Speaker,Electronics,2,79,0.15,duplicate order_id in file
+ORD703008,2024-10-07,North,Coffee Maker,Misc,1,89,0.2,unknown category
+ORD703011,2024-10-12,East,Throw Blanket,Home,-2,45,0.0,quantity not a positive whole number
+ORD703091,2024-10-07,West,Desk Lamp,Misc,4,39,0.0,unknown category
+ORD703110,not a date,West,Desk Lamp,Home,2,39,0.0,invalid date
+ORD703162,2024-10-08,North,Throw Blanket,Home,1,45,1.5,discount out of range
+ORD703203,not a date,South,Power Bank,Electronics,3,35,0.0,invalid date
+ORD703237,2024-10-11,,Cotton T-Shirt,Clothing,1,22,0.05,missing value
+ORD703293,2024-10-13,,Yoga Mat,Sports,2,28,0.15,missing value
+ORD703309,2024-10-11,East,Power Bank,Electronics,3,35,0.1,duplicate order_id in file
+ORD703309,2024-10-07,West,Face Serum,Beauty,1,32,0.0,duplicate order_id in file

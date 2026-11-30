@@ -1,0 +1,16 @@
+order_id,order_date,region,product,category,quantity,unit_price,discount,reason
+ORD700562,2024-09-11,,Throw Blanket,Home,3,45,0.2,missing value
+ORD700631,2024-09-13,West,Power Bank,Electronics,3,35,1.5,discount out of range
+ORD700637,2024-09-10,,Hair Dryer,Beauty,3,75,0.15,missing value
+ORD700652,2024-09-14,East,Cotton T-Shirt,Clothing,1,22,1.5,discount out of range
+ORD700663,2024-09-11,East,Denim Jeans,Misc,1,65,0.0,unknown category
+ORD700670,2024-09-11,North,Coffee Maker,Home,2,89,0.2,duplicate order_id in file
+ORD700670,2024-09-13,East,Bluetooth Speaker,Electronics,3,79,0.0,duplicate order_id in file
+ORD700709,2024-09-12,South,Face Serum,Beauty,-1,32,0.0,quantity not a positive whole number
+ORD700746,not a date,North,Power Bank,Electronics,4,35,0.0,invalid date
+ORD700757,2024-09-11,South,Hair Dryer,Beauty,3,75,0.15,duplicate order_id in file
+ORD700757,2024-09-12,South,Cotton T-Shirt,Clothing,2,22,0.0,duplicate order_id in file
+ORD700762,2024-09-11,East,Denim Jeans,Clothing,-2,65,0.1,quantity not a positive whole number
+ORD700802,2024-09-15,West,Face Serum,Misc,2,32,0.0,unknown category
+ORD700900,not a date,East,Bluetooth Speaker,Electronics,4,79,0.0,invalid date
+ORD700936,2024-09-12,South,Cotton T-Shirt,Clothing,-1,22,0.0,quantity not a positive whole number
